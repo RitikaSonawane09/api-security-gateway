@@ -1,0 +1,21 @@
+target: "http://localhost:8081"
+
+rate_limit:
+  rps: 5
+  burst: 10
+
+jwt:
+  enabled: true
+  secret: "supersecret"
+
+redis:
+  address: "localhost:6379"
+  window_seconds: 1
+
+anomaly:
+  max_body_size: 1048576
+  blocked_user_agents:
+    - curl
+    - python-requests
+  required_headers:
+    - X-API-Key

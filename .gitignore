@@ -1,0 +1,28 @@
+# Binaries
+gateway
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go build files
+bin/
+dist/
+
+# Dependency directories
+vendor/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+
+# Logs
+*.log
